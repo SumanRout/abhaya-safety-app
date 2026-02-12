@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect } from 'react';
 import { StyleSheet, View, Text, TouchableOpacity, Alert, Switch } from 'react-native';
 import MapView, { Polyline, Marker, UrlTile } from 'react-native-maps';
@@ -7,8 +6,7 @@ import * as Location from 'expo-location';
 // ---------------------------------------------------------
 // 🔧 CONFIGURATION: CHANGE THIS TO YOUR LAPTOP'S IP!
 // ---------------------------------------------------------
-const LAPTOP_IP = '172.20.10.2'; 
-const BACKEND_URL = `http://${LAPTOP_IP}:8000`; 
+
 // ---------------------------------------------------------
 
 export default function App() {
@@ -34,7 +32,7 @@ export default function App() {
         longitudeDelta: 0.015,
       });
 
-      fetchHeatmap("day"); // Load Day map initially
+      fetchHeatmap("light"); // Load Day map initially
     })();
   }, []);
 

@@ -6,8 +6,8 @@ import * as Location from 'expo-location';
 // ---------------------------------------------------------
 // 🔧 YOUR IP ADDRESS (Make sure this is correct!)
 // ---------------------------------------------------------
-const LAPTOP_IP = '172.20.10.2'; 
-const BACKEND_URL = `http://${LAPTOP_IP}:8000`; 
+const LAPTOP_IP = '192.168.29.161'; 
+const BACKEND_URL = `http://${'172.20.10.2'}:8000`; 
 // ---------------------------------------------------------
 
 export default function App() {

@@ -1,0 +1,25 @@
+# FastAPI Backend Dependencies for SOS Emergency App
+
+# Core FastAPI framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+
+# OSMnx for OpenStreetMap data
+osmnx==1.9.1
+networkx==3.2.1
+
+# Geospatial libraries
+geopandas==0.14.2
+shapely==2.0.2
+
+# Additional dependencies
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# For data handling
+numpy==1.26.3
+pandas==2.2.0
+
+# For async operations
+httpx==0.26.0
